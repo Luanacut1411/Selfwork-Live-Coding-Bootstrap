@@ -1,0 +1,224 @@
+*{
+  font-family: "Montserrat", sans-serif;
+}
+
+h1, h2, h3, .h1, .h2, .h3{
+    font-family: "Roboto", sans-serif;
+}
+
+html{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* variabili */
+:root{
+    --yl: rgb(255, 237, 0);
+    --w: #F6F6F6;
+    --vt: rgb(32,25,66);
+    --vs: rgb(8, 4, 37);
+    --fx: rgb(208, 1, 179)
+}
+
+.bg-yl{
+    background-color: var(--yl);
+}
+
+.bg-w{
+    background-color: var(--w);
+}
+
+.bg-vt{
+    background-color: var(--vt);
+}
+
+.bg-vs{
+    background-color: var(--vs) !important;
+}
+
+.bg-fx{
+    background-color: var(--fx);
+}
+
+.text-yl{
+    color: var(--yl);
+}
+
+.text-w{
+    color: var(--w) !important;
+}
+
+.text-vt{
+    color: var(--vt);
+}
+
+.text-vs{
+    color: var(--vs);
+}
+
+.text-fx{
+    color: var(--fx);
+}
+
+.btn-yl{
+    color: var(--yl)
+}
+
+/* header */
+
+.header-custom{
+    height: 100vh;
+    background-image: url(media/bg-1.jpg);
+    background-position: center top; 
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.videogame{
+    height: 100vh;
+    
+}
+
+
+.icona-calendario-gialla {
+  filter: invert(85%) sepia(83%) saturate(2711%) hue-rotate(357deg) brightness(104%) contrast(104%);
+}
+
+.btn-custom-gioca {
+  background-color: transparent !important; 
+  color: var(--yl) !important;              
+  border: 1px solid rgb(255, 237, 0) !important;
+  font-size: 0.75rem !important;
+  
+}
+
+.btn-custom-gioca:hover,
+.btn-custom-gioca:focus,
+.btn-custom-gioca:active {
+  background-color: transparent !important; 
+  color: var(--yl) !important;              
+  border: 1px solid rgb(255, 237, 0) !important;    
+  box-shadow: none !important;
+}
+
+/* section2 */
+
+.section2{
+    z-index: 2;
+    height: 80vh;
+    background-color: var(--vt);
+    position: relative;
+    margin-top: -3px;
+    
+}
+
+/* section3 */
+
+.section3{
+    height: 100vh;
+    background-image: url(media/bg-2.jpg);
+    background-position: center top; 
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.icona-calendario-bianca {
+  filter: brightness(0) invert(96%) sepia(6%) saturate(22%) hue-rotate(180deg) brightness(101%) contrast(95%);
+}
+
+.campo-linea {
+    background-color: transparent !important; 
+    border: none !important;                  
+    border-radius: 0 !important;           
+    padding-left: 0 !important;               
+    color: var(--w) !important;               
+}
+
+.campo-linea:focus {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;              
+    color: var(--w) !important;
+}
+
+.campo-linea::placeholder {
+    color: #555555 !important; 
+    opacity: 1 !important;     
+}
+
+.linea{
+    height: 1px;
+    background-color: var(--fx);
+    width: 100%;
+}
+
+.linea-italia{
+    height: 1px;
+    background-color: var(--fx);
+    width: 90%;
+}
+
+
+
+.btn-warning{
+    --bs-btn-bg: var(--yl);
+}
+
+/* section4 */
+
+.immagine4{
+    height: ;
+}
+
+/* section 5 */
+
+.section5{
+     height: 80vh;
+    background-image: url(media/bg-3.jpg);
+    background-position: center; 
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Footer */
+
+
+
+
+
+
+/* mediaquery */
+@media (max-width: 767.98px) {
+  .header-custom {
+    height: auto !important;          
+    /* min-height: 100vh; */
+    padding-top: 50px !important;     
+    padding-bottom: 40px !important; 
+  }
+
+  .immagine4{
+    max-width: 30%; 
+    margin: 0 auto; 
+    display: block;
+  }
+
+
+.videogame2{
+    max-width: 30% !important;
+    max-height: 30% !important; 
+    margin: 0 auto; 
+    display: block;
+  }
+
+  .logo-3{
+    width: 30% !important;
+    height: 30% !important;
+    /* display: block; */
+  }
+
+.footer{
+    max-height: 10px;
+    font-size: 5px;
+}
+
+}
